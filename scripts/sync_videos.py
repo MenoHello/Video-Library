@@ -25,7 +25,7 @@ if not required.issubset(set(reader.fieldnames or [])):
 
 def clean(value):
     value = (value or "").replace("\ufeff", "").strip()
-    value = re.sub(r"\\s+", " ", value)
+    value = re.sub(r"\s+", " ", value)
     return value.strip().strip('"').strip()
 
 def video_details(source, url):
