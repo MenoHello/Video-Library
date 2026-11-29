@@ -269,7 +269,7 @@
   }
 
   function cardMarkup(video) {
-    const categories = (video.categories || []).map(escapeHtml).join(' ');
+    const categories = escapeHtml(JSON.stringify(video.categories || []));
     let media = '';
     if (video.source === 'Instagram') {
       media = '<blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="' +
@@ -286,7 +286,7 @@
 
   function filterVideos() {
     grid.querySelectorAll('.video-item').forEach(card => {
-      const categories = (card.dataset.category || '').split(' ');
+      const categories = JSON.parse(card.dataset.category || '[]');
       card.classList.toggle('active', activeCategory === 'all' || categories.includes(activeCategory));
     });
     if (window.instgrm && window.instgrm.Embeds) window.instgrm.Embeds.process();
