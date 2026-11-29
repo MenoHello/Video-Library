@@ -1,3 +1,694 @@
 {
-  "videos": []
+  "videos": [
+    {
+      "source": "YouTube",
+      "url": "https://youtu.be/9dRiPyIDKpI?si=2ior1lNVz2O0czsS",
+      "embedUrl": "https://www.youtube.com/embed/9dRiPyIDKpI",
+      "title": "Doctor’s Guide to HRT: Everything You Need to Know",
+      "description": "This video covers the benefits, risks, different types of HRT (including bioidentical vs synthetic), and how to find a provider who understands personalized hormone care. A must-watch for anyone exploring HRT during peri/menopause.",
+      "categories": [
+        "Hormones & HRT",
+        "Expert Advice & Interviews"
+      ]
+    },
+    {
+      "source": "Instagram",
+      "url": "https://www.instagram.com/reel/DKZi_Yzxjg2/",
+      "embedUrl": "https://www.instagram.com/reel/DKZi_Yzxjg2/",
+      "title": "Finding the Right Way to Use Progesterone for You",
+      "description": "There’s more than one way to use progesterone—and the right approach can make a meaningful difference. Hormone therapy isn’t one-size-fits-all; it’s a personal journey toward finding what supports your quality of life. Fine-tuning your progesterone use, making adjustments along the way, and having the support of a knowledgeable doctor are key to feeling your best during perimenopause and menopause.",
+      "categories": [
+        "Hormones & HRT"
+      ]
+    },
+    {
+      "source": "YouTube",
+      "url": "https://www.youtube.com/embed/BdDfkdkAQiw?si=sb3R9k5Jp4Na-3x2",
+      "embedUrl": "https://www.youtube.com/embed/BdDfkdkAQiw",
+      "title": "Why Progesterone Matters in Menopause: Even if You Don't Have a Uterus",
+      "description": "Navigating the challenges of menopause? Progesterone might be the missing piece. This video explores how progesterone can support your well-being during peri/menopause—offering relief from hot flashes, better sleep, improved mood, and greater hormonal balance. Learn how this powerful hormone can make a meaningful difference in how you feel every day.",
+      "categories": [
+        "Hormones & HRT",
+        "Expert Advice & Interviews"
+      ]
+    },
+    {
+      "source": "YouTube",
+      "url": "https://www.youtube.com/embed/JJZ8z_nTCZQ?si=au2LfVeqW6vnTswd",
+      "embedUrl": "https://www.youtube.com/embed/JJZ8z_nTCZQ",
+      "title": "You Are Not Crazy! How Menopause Affects the Brain — Lisa Mosconi",
+      "description": "Sharing groundbreaking findings from her research, neuroscientist Lisa Mosconi reveals how decreasing hormonal levels affect brain aging — and shares simple lifestyle changes you can make to support lifelong brain health.",
+      "categories": [
+        "Expert Advice & Interviews"
+      ]
+    },
+    {
+      "source": "Instagram",
+      "url": "https://www.instagram.com/reel/DJAK_EQT3t9/",
+      "embedUrl": "https://www.instagram.com/reel/DJAK_EQT3t9/",
+      "title": "New Guidelines for Treating GSM in Peri/Menopause",
+      "description": "Genitourinary Syndrome of Menopause (GSM) is a chronic condition caused by thinning and inflammation of the vaginal and urethral tissues. New clinical guidelines now recommend hormonal interventions—like vaginal estrogen—as the first line of treatment. In this video, learn why these changes matter, how vaginal estrogen can support GSM and overactive bladder, and what this means for long-term vaginal and urinary health in peri/menopause.",
+      "categories": [
+        "Hormones & HRT",
+        "Symptoms & Relief"
+      ]
+    },
+    {
+      "source": "Instagram",
+      "url": "https://www.instagram.com/reel/DKwcqFWMblG/?utm_source=ig_web_copy_link",
+      "embedUrl": "https://www.instagram.com/reel/DKwcqFWMblG/",
+      "title": "Why Fewer Eggs Means Less Estrogen in Peri/Menopause",
+      "description": "Women are born with all the eggs they'll ever have—and those eggs are a key source of estrogen. During peri/menopause, the number of eggs drops significantly, and with it, estrogen levels decline. This video breaks down how that hormonal shift triggers many of the symptoms women experience, from hot flashes to mood swings and more. Understanding the root cause helps make sense of the changes happening in your body.",
+      "categories": [
+        "Hormones & HRT",
+        "Expert Advice & Interviews"
+      ]
+    },
+    {
+      "source": "YouTube",
+      "url": "https://youtu.be/7sqtzYw-vcQ?si=VKC_cVtpZAeD45eK",
+      "embedUrl": "https://www.youtube.com/embed/7sqtzYw-vcQ",
+      "title": "Topical Estrogen for Aging Skin: Who It Helps and How to Use It",
+      "description": "Can topical estrogen help with aging skin during peri/menopause? In this video, dermatologist Dr. Sam Ellis takes a deep dive into how topical estrogen works, who may benefit most, and what to consider before using it. From improving skin thickness and elasticity to boosting hydration, learn how hormones may play a role in supporting healthier, more resilient skin.",
+      "categories": [
+        "Hormones & HRT",
+        "Expert Advice & Interviews"
+      ]
+    },
+    {
+      "source": "Instagram",
+      "url": "https://www.instagram.com/reel/DLsYLklRe30/",
+      "embedUrl": "https://www.instagram.com/reel/DLsYLklRe30/",
+      "title": "What You Should Know About Oral Estrogen",
+      "description": "Oral estrogen isn’t just a different format—it’s processed differently by your body. Learn how oral estrogen is metabolized through the liver and what that means for your overall health. If you're considering HRT, understanding the effects of oral estrogen is a key part of making informed choices.",
+      "categories": [
+        "Hormones & HRT"
+      ]
+    },
+    {
+      "source": "Instagram",
+      "url": "https://www.instagram.com/reel/DJkNzsCpvY6/",
+      "embedUrl": "https://www.instagram.com/reel/DJkNzsCpvY6/",
+      "title": "Why Do Women Have to Suffer Before Getting HRT?",
+      "description": "How much discomfort should women endure before doctors prescribe hormone replacement therapy? Unlike many other health conditions, women are often told to “wait” until symptoms severely disrupt their lives before treatment begins. This video challenges that mindset and sheds light on the urgency of timely support during peri/menopause.",
+      "categories": [
+        "Real Talk & Perspectives"
+      ]
+    },
+    {
+      "source": "Instagram",
+      "url": "https://www.instagram.com/reel/DF4WYyex9Dm/",
+      "embedUrl": "https://www.instagram.com/reel/DF4WYyex9Dm/",
+      "title": "Changing My Mind About HRT: One Woman’s Journey",
+      "description": "For years, she believed hormone replacement therapy (HRT) was risky—just like so many of us who grew up hearing the warnings from the WHI study. But that study has since been debunked, and newer research paints a very different picture. In this video, one woman shares her decision to start HRT after digging into the latest science, talking with experts, and reflecting on her own health. She’s now using progesterone and estradiol gel—and she’s inviting others to follow her journey.",
+      "categories": [
+        "Real Talk & Perspectives"
+      ]
+    },
+    {
+      "source": "Instagram",
+      "url": "https://www.instagram.com/reel/DIhOCFtzBu-/",
+      "embedUrl": "https://www.instagram.com/reel/DIhOCFtzBu-/",
+      "title": "One Woman’s HRT Routine: What She Uses and Why",
+      "description": "Hormone therapy wasn’t a quick fix for her—it was a carefully researched, supported decision. In this video, Tamsen Fadal shares her personal HRT routine, including the specific prescriptions she uses and how she incorporates them into daily life. HRT isn’t right for everyone, but for her, it was life-changing. A candid look at what personalized menopause care can really look like.",
+      "categories": [
+        "Real Talk & Perspectives"
+      ]
+    },
+    {
+      "source": "Instagram",
+      "url": "https://www.instagram.com/reel/Cv5Dc1eMQX_/",
+      "embedUrl": "https://www.instagram.com/reel/Cv5Dc1eMQX_/",
+      "title": "Muscle and Joint Pain in Peri/Menopause: A Common but Overlooked Symptom",
+      "description": "Aching hips, lower back pain, frozen shoulder—musculoskeletal pain is one of the most common and disruptive symptoms of peri/menopause. In fact, 71% of women report it as their most troublesome issue.",
+      "categories": [
+        "Real Talk & Perspectives"
+      ]
+    },
+    {
+      "source": "Instagram",
+      "url": "https://www.instagram.com/reel/DJm1a7zJJ4z/",
+      "embedUrl": "https://www.instagram.com/reel/DJm1a7zJJ4z/",
+      "title": "Vaginal Estrogen Is Key for Treating GSM Symptoms",
+      "description": "Genitourinary Syndrome of Menopause (GSM) causes uncomfortable symptoms that affect quality of life, but vaginal estrogen is a proven and effective treatment. Vaginal estrogen is recommended as the first line of defense for managing GSM symptoms during peri/menopause.",
+      "categories": [
+        "Hormones & HRT"
+      ]
+    },
+    {
+      "source": "YouTube",
+      "url": "https://youtu.be/otnn0Ffqelk?si=1eqfRF_MKvqRx_Mt",
+      "embedUrl": "https://www.youtube.com/embed/otnn0Ffqelk",
+      "title": "Should You Take Progesterone for Menopause Symptoms? 3 Reasons For and Against",
+      "description": "This video breaks down three compelling reasons to consider optimizing progesterone—and three reasons some women choose not to. You'll learn how progesterone supports uterine health, balances estradiol, improves sleep and mood, and even plays a role in cancer prevention. They also cover why some women need it even after a hysterectomy, plus common concerns like intolerance and side effects. A must-watch for anyone exploring hormone therapy during peri/menopause.",
+      "categories": [
+        "Hormones & HRT",
+        "Expert Advice & Interviews"
+      ]
+    },
+    {
+      "source": "Instagram",
+      "url": "https://www.instagram.com/reel/DL0G7tMuuCY/",
+      "embedUrl": "https://www.instagram.com/reel/DL0G7tMuuCY/",
+      "title": "Low Estrogen, High Inflammation: The Hidden Cause of Joint and Muscle Pain",
+      "description": "Frozen shoulder, plantar fasciitis, hip pain—these aren’t just random aches. They can all be linked to low estrogen levels during peri/menopause. This video explains how declining estrogen increases inflammation in the body, affecting muscles, joints, and bones. If you're experiencing unexplained pain, it might be hormonal—and you're not imagining it.",
+      "categories": [
+        "Hormones & HRT",
+        "Real Talk & Perspectives"
+      ]
+    },
+    {
+      "source": "Instagram",
+      "url": "https://www.instagram.com/reel/DL52lTzOf53/",
+      "embedUrl": "https://www.instagram.com/reel/DL52lTzOf53/",
+      "title": "Choosing the Right HRT: One Woman’s Honest Breakdown",
+      "description": "Feeling overwhelmed by HRT options? You’re not alone. In this video, one woman shares the three hormone therapy choices her doctor offered—and how she navigated the pros and cons to find what worked best for her. A real-life look at how informed decisions can lead to better outcomes in peri/menopause.",
+      "categories": [
+        "Real Talk & Perspectives"
+      ]
+    },
+    {
+      "source": "YouTube",
+      "url": "https://youtu.be/ZXPZBFWaBQs?si=t7LlGmpsIdZP4CvW",
+      "embedUrl": "https://www.youtube.com/embed/ZXPZBFWaBQs",
+      "title": "Which Type of Progesterone Is Best for Menopausal Hormone Therapy?",
+      "description": "Choosing the right type of progesterone is a key part of any hormone therapy plan. This video compares synthetic vs. bioidentical progesterone, explains the differences between compounded and commercially available options, and helps viewers understand how to determine whether their current progesterone is effectively meeting their needs. A helpful overview for anyone considering or currently using hormone therapy during peri/menopause.",
+      "categories": [
+        "Real Talk & Perspectives",
+        "Expert Advice & Interviews"
+      ]
+    },
+    {
+      "source": "Instagram",
+      "url": "https://www.instagram.com/reel/DLzzqVxghGe/",
+      "embedUrl": "https://www.instagram.com/reel/DLzzqVxghGe/",
+      "title": "Tips for Using Vaginal Estrogen Cream Effectively",
+      "description": "Vaginal estrogen cream is highly effective in treating Genitourinary Syndrome of Menopause (GSM), including preventing UTIs and improving urinary urgency and frequency.",
+      "categories": [
+        "Real Talk & Perspectives"
+      ]
+    },
+    {
+      "source": "Instagram",
+      "url": "https://www.instagram.com/reel/DIhPt3fzzQ9/",
+      "embedUrl": "https://www.instagram.com/reel/DIhPt3fzzQ9/",
+      "title": "Menopause Math: Can You Use Vaginal and Systemic Estrogen Together?",
+      "description": "X + 0 = X. When it comes to hormone therapy, that equation makes perfect sense. This video explains why using vaginal estrogen alongside systemic estrogen is not only safe, but often recommended. Learn how they work differently in the body and why combining them can offer more complete symptom relief during peri/menopause.",
+      "categories": [
+        "Hormones & HRT",
+        "Real Talk & Perspectives"
+      ]
+    },
+    {
+      "source": "YouTube",
+      "url": "https://youtu.be/udR9mEFEuGA?si=tOom_ij4EVp4AYC8",
+      "embedUrl": "https://www.youtube.com/embed/udR9mEFEuGA",
+      "title": "Estradiol and HRT: What the Science Really Says About Menopause and Health Risks",
+      "description": "This video offers clear, research-based information to support informed decision-making around hormone therapy. It explains why estradiol loss is genetically programmed, how it contributes to long-term health risks like osteoporosis and heart disease, and what truly causes common menopause symptoms. It also addresses common concerns about breast cancer, heart attack, stroke, and blood clots—while clarifying the misunderstood findings of the Women’s Health Initiative (WHI) study.",
+      "categories": [
+        "Hormones & HRT",
+        "Expert Advice & Interviews"
+      ]
+    },
+    {
+      "source": "Instagram",
+      "url": "https://www.instagram.com/reel/DKL_FfKomGv/?utm_source=ig_web_copy_link",
+      "embedUrl": "https://www.instagram.com/reel/DKL_FfKomGv/",
+      "title": "Menopause and Itchy Skin: What’s Really Going On?",
+      "description": "Itchy, sensitive skin during peri/menopause? You’re not imagining it. As estrogen levels decline, your skin loses moisture, collagen, and elasticity—leading to dryness, irritation, and that all-over itchy feeling. This video explains why it happens and helps you understand what’s going on beneath the surface so you can find real relief.",
+      "categories": [
+        "Real Talk & Perspectives",
+        "Symptoms & Relief"
+      ]
+    },
+    {
+      "source": "Instagram",
+      "url": "https://www.instagram.com/reel/DFee5N2MpKR/?utm_source=ig_web_copy_link",
+      "embedUrl": "https://www.instagram.com/reel/DFee5N2MpKR/",
+      "title": "What Holds Everything in Place After a Hysterectomy?",
+      "description": "Ever wondered what happens inside your body after a hysterectomy? If your uterus is removed, what keeps everything else from shifting? This video explains how the body adapts, what structures provide support, and how your pelvic organs stay in place",
+      "categories": [
+        "Expert Advice & Interviews"
+      ]
+    },
+    {
+      "source": "Instagram",
+      "url": "https://www.instagram.com/reel/DFXAlMzMWoT/",
+      "embedUrl": "https://www.instagram.com/reel/DFXAlMzMWoT/",
+      "title": "The Transcendence of Menopause: Embracing Emotional Resilience and Rebirth",
+      "description": "What if menopause isn’t an ending, but a radical system reboot? Dr. Masconi reveals how our brains rewire during menopause, leading to greater emotional resilience. Many cultures, like Japan, honor the transcendence of menopause as a profound transformation—a time of wisdom, personal power, and new beginnings. This video invites you to rethink menopause as a powerful phase of growth and transcendence.",
+      "categories": [
+        "Hormones & HRT",
+        "Expert Advice & Interviews"
+      ]
+    },
+    {
+      "source": "YouTube",
+      "url": "https://youtu.be/VACnawb4PdM?si=f71XPb-aE3Z6eHrp",
+      "embedUrl": "https://www.youtube.com/embed/VACnawb4PdM",
+      "title": "Testosterone for Menopause: 3 Reasons to Consider It—and 3 Reasons Some Don’t",
+      "description": "This video explores six key factors to help women make an informed decision about testosterone therapy after menopause. It outlines how testosterone supports muscle mass, bone strength, mobility, energy, and sexual desire—and highlights emerging evidence that it may reduce breast cancer risk. It also addresses common concerns, including potential side effects like hair growth or voice changes, and explains what it means that testosterone is currently prescribed off-label for women in the U.S.",
+      "categories": [
+        "Hormones & HRT",
+        "Expert Advice & Interviews"
+      ]
+    },
+    {
+      "source": "Instagram",
+      "url": "https://www.instagram.com/reel/DLBCbiAJurD/",
+      "embedUrl": "https://www.instagram.com/reel/DLBCbiAJurD/",
+      "title": "Multiple Ways to Support Women in Peri/Menopause",
+      "description": "From lifestyle changes and nutrition to improving sleep hygiene and reducing alcohol, there are many tools to help women navigate peri/menopause.",
+      "categories": [
+        "Hormones & HRT"
+      ]
+    },
+    {
+      "source": "YouTube",
+      "url": "https://www.youtube.com/embed/pRyUWWwGhp8?si=x7sWmzoWD1rpR-MA",
+      "embedUrl": "https://www.youtube.com/embed/pRyUWWwGhp8",
+      "title": "The Invisible Load: Why Mental Overload Hits Women Hard",
+      "description": "From sick days to snack duty, vacation planning to grocery lists—this video explores the relentless mental weight women carry every day. It’s not just stress—it’s survival mode. Let’s name it, unpack it, and talk about what needs to change.",
+      "categories": [
+        "Real Talk & Perspectives"
+      ]
+    },
+    {
+      "source": "YouTube",
+      "url": "https://www.youtube.com/embed/1KcOlkKayTc?si=gs3T7nrDyHvaeN44",
+      "embedUrl": "https://www.youtube.com/embed/1KcOlkKayTc",
+      "title": "JAMA Study: Why It’s Time to Rethink Hormone Therapy for Menopause",
+      "description": "A new review published in the Journal of the American Medical Association urges a fresh look at hormone therapy for menopause. The findings suggest that for women in early menopause, the benefits of hormone replacement therapy (HRT) outweigh the risks. This video breaks down what the research says, why it matters, and how it could change the conversation around HRT and women’s health.",
+      "categories": [
+        "Hormones & HRT",
+        "Expert Advice & Interviews"
+      ]
+    },
+    {
+      "source": "YouTube",
+      "url": "https://www.youtube.com/embed/2_7fF25OIoE?si=KPn_xBNRg9unpfb",
+      "embedUrl": "https://www.youtube.com/embed/2_7fF25OIoE",
+      "title": "The Other Side of HRT: What Are the Risks of Not Taking Hormones?",
+      "description": "Most women have heard about the potential risks of hormone replacement therapy (HRT)—but what about the risks of not taking it? This video takes a research-backed, real-world look at the other side of the story. Learn how long-term hormone deficiency can impact your health, and why the conversation around HRT deserves more nuance, clarity, and context",
+      "categories": [
+        "Hormones & HRT",
+        "Expert Advice & Interviews"
+      ]
+    },
+    {
+      "source": "Instagram",
+      "url": "https://www.instagram.com/reel/DLVlA8_uE8i/?utm_source=ig_web_copy_link",
+      "embedUrl": "https://www.instagram.com/reel/DLVlA8_uE8i/",
+      "title": "Protect Your Bones in Menopause: Why a DEXA Scan Matters",
+      "description": "Menopause can quietly steal bone strength—often without obvious symptoms. Estrogen plays a key role in keeping bones strong, and its decline can lead to faster bone loss. This video encourages women to take action early: schedule a DEXA scan, know your numbers, and start protecting your bone health during peri/menopause.",
+      "categories": [
+        "Real Talk & Perspectives"
+      ]
+    },
+    {
+      "source": "YouTube",
+      "url": "https://youtu.be/TVUtMvZwxzk?si=JFhLx7wNQUPXQm4Y",
+      "embedUrl": "https://www.youtube.com/embed/TVUtMvZwxzk",
+      "title": "Progesterone Replacement in Peri/Menopause: What to Know Before Starting (Part I)",
+      "description": "This video is Part I of a two-part series that demystifies progesterone replacement during peri/menopause. It covers when progesterone is necessary, what its key benefits are, and important situations where it may not be appropriate. A valuable overview for anyone exploring hormone therapy and looking to better understand the role of progesterone in midlife health.",
+      "categories": [
+        "Hormones & HRT"
+      ]
+    },
+    {
+      "source": "Instagram",
+      "url": "https://www.instagram.com/reel/DHHLLXcy19d/",
+      "embedUrl": "https://www.instagram.com/reel/DHHLLXcy19d/",
+      "title": "Death by a Thousand Decisions: The Hidden Mental Toll on Women",
+      "description": "What should I do with the old toys? Where’s that charger? Do we keep this or toss it? In this candid video, a wife and mom breaks down how the never-ending stream of tiny, invisible choices adds up to real mental fatigue. It’s not indecision—it’s decision overload, and it’s exhausting.",
+      "categories": [
+        "Real Talk & Perspectives"
+      ]
+    },
+    {
+      "source": "YouTube",
+      "url": "https://youtu.be/FN5DFIgAx1U?si=DtUjD4L3dLMsK24G",
+      "embedUrl": "https://www.youtube.com/embed/FN5DFIgAx1U",
+      "title": "Progesterone Replacement in Peri/Menopause: When, Why, and How to Use It (Part II)",
+      "description": "This follow-up video dives deeper into progesterone replacement during peri/menopause, focusing on when it’s needed, who benefits most, and how it’s typically used. It also outlines the specific benefits of progesterone and offers a breakdown of commonly recommended types of replacement therapy. A helpful resource for anyone seeking clarity on hormone therapy options.",
+      "categories": [
+        "Hormones & HRT"
+      ]
+    },
+    {
+      "source": "Instagram",
+      "url": "https://www.instagram.com/reel/DL4Qn1tItB-/",
+      "embedUrl": "https://www.instagram.com/reel/DL4Qn1tItB-/",
+      "title": "Restless Legs in Peri/Menopause: Why It Happens and What to Know",
+      "description": "That irresistible urge to move your legs at night? The crawling, tingling, itchy sensations? You’re not imagining it—Restless Leg Syndrome (RLS) often begins or worsens during peri/menopause. This video explains why hormonal changes may trigger or intensify RLS symptoms, how it affects sleep and quality of life, and what you can do to start finding relief.",
+      "categories": [
+        "Real Talk & Perspectives",
+        "Symptoms & Relief"
+      ]
+    },
+    {
+      "source": "Instagram",
+      "url": "https://www.instagram.com/reel/DJrUHzMyFPH/",
+      "embedUrl": "https://www.instagram.com/reel/DJrUHzMyFPH/",
+      "title": "The Fallout of the WHI Study: How HRT Misinformation Still Shapes Menopause Care",
+      "description": "After the Women’s Health Initiative (WHI) study, hormone therapy was largely abandoned—and most medical training still hasn’t caught up. This video explores how the lack of proper education around HRT has left generations of doctors unprepared to support women in peri/menopause. Learn how institutional bias and outdated fears continue to block progress, limit options, and prevent women from getting the care they deserve.",
+      "categories": [
+        "Hormones & HRT"
+      ]
+    },
+    {
+      "source": "YouTube",
+      "url": "https://youtu.be/AUrt-v9QD8I?si=rRPL9BwZ0Z4EiYVq",
+      "embedUrl": "https://www.youtube.com/embed/AUrt-v9QD8I",
+      "title": "Finding the Best Vaginal Estrogen for Genitourinary Syndrome of Menopause (GSM)",
+      "description": "For those experiencing vaginal dryness, pain with intercourse, or frequent UTIs during menopause, vaginal estrogen can offer effective relief. This video explores the various treatment options for Genitourinary Syndrome of Menopause (GSM), including creams, suppositories, tablets, DHEA inserts, and the 90-day estradiol vaginal ring (Estring). Learn how these options compare and what to consider when choosing the best fit for your needs.",
+      "categories": [
+        "Hormones & HRT"
+      ]
+    },
+    {
+      "source": "Instagram",
+      "url": "https://www.instagram.com/reel/DEvJjt_Ryqn/",
+      "embedUrl": "https://www.instagram.com/reel/DEvJjt_Ryqn/",
+      "title": "Hip Pain and Menopause: The Symptom No One Warns You About",
+      "description": "She thought she’d injured herself—but the real cause of her hip pain was something few women are told about: menopause. After MRIs, PT, chiropractic care, and no relief, she finally learned she had gluteal tendinopathy, a condition often linked to hormonal shifts in peri/menopause. This video highlights how common hip pain is during this stage of life—and why so many women go misdiagnosed or dismissed.",
+      "categories": [
+        "Real Talk & Perspectives"
+      ]
+    },
+    {
+      "source": "Instagram",
+      "url": "https://www.instagram.com/reel/DJaQ-lPJY1A/",
+      "embedUrl": "https://www.instagram.com/reel/DJaQ-lPJY1A/",
+      "title": "What’s Happening Inside Your Ovaries During Peri/Menopause?",
+      "description": "Peri/menopause brings big changes inside your ovaries. This video breaks down what’s actually happening as your egg supply declines, hormone production shifts, and your body prepares for menopause. Understanding these ovarian changes helps explain the symptoms you may be experiencing and why your hormones fluctuate so much during this transition.",
+      "categories": [
+        "Real Talk & Perspectives",
+        "Expert Advice & Interviews"
+      ]
+    },
+    {
+      "source": "Instagram",
+      "url": "https://www.instagram.com/reel/DL9TWFLIiOm/",
+      "embedUrl": "https://www.instagram.com/reel/DL9TWFLIiOm/",
+      "title": "Frozen Shoulder and Menopause: What’s the Connection?",
+      "description": "Shoulder stiffness or pain making daily movements difficult? You might be dealing with frozen shoulder—and yes, it could be linked to hormonal changes during peri/menopause. This video explores how declining estrogen can contribute to inflammation and joint issues like frozen shoulder, and why so many women first experience it around this stage of life.",
+      "categories": [
+        "Expert Advice & Interviews"
+      ]
+    },
+    {
+      "source": "Instagram",
+      "url": "https://www.instagram.com/reel/DJZzWOoJSpo/",
+      "embedUrl": "https://www.instagram.com/reel/DJZzWOoJSpo/",
+      "title": "Managing Bone and Joint Pain in Peri/Menopause: The Role of Estrogen",
+      "description": "Bone and joint pain during peri/menopause is common—and once again, estrogen plays a key role. This video explains how estrogen supports bone growth and regulates osteoclasts, the cells that break down bone. When estrogen declines, bone health can suffer, leading to pain and increased risk of injury. Learn how managing hormone levels can help ease discomfort and protect your bones.",
+      "categories": [
+        "Real Talk & Perspectives",
+        "Expert Advice & Interviews"
+      ]
+    },
+    {
+      "source": "YouTube",
+      "url": "https://www.youtube.com/embed/cljITUAen_Q?si=Pixke5EeWzUwWLty",
+      "embedUrl": "https://www.youtube.com/embed/cljITUAen_Q",
+      "title": "He Gets It: One Dad’s Wake-Up Call About the Mental Load",
+      "description": "When a husband and father finally sees the invisible work his partner carries—every chore, appointment, detail, and decision—it hits different. In this honest reflection, he breaks down what so many miss: the weight women bear without recognition, even from themselves. A must-watch for partners, parents, and anyone ready to understand more deeply.",
+      "categories": [
+        "Real Talk & Perspectives"
+      ]
+    },
+    {
+      "source": "Instagram",
+      "url": "https://www.instagram.com/reel/DBVKLYzsGjm/",
+      "embedUrl": "https://www.instagram.com/reel/DBVKLYzsGjm/",
+      "title": "How Big Are Ovaries After Menopause? Surprising Facts!",
+      "description": "Ever wondered what happens to the size of your ovaries after menopause? This video dives into the fascinating changes your ovaries go through once menopause hits, including how much they shrink and why. It’s a quick, interesting look at what’s happening inside your body during this transition.",
+      "categories": [
+        "Real Talk & Perspectives",
+        "Expert Advice & Interviews"
+      ]
+    },
+    {
+      "source": "YouTube",
+      "url": "https://www.youtube.com/embed/EHE2sLyreCs?si=DJTwwFrQge1jsOaX",
+      "embedUrl": "https://www.youtube.com/embed/EHE2sLyreCs",
+      "title": "Menopause Brain: What’s Really Happening—and How to Handle It",
+      "description": "Brain fog, forgetfulness, mental fatigue—it’s not just in your head. In this powerful video, Maria Shriver and Dr. Lisa Mosconi unpack what ‘menopause brain’ really means, how shifting hormones impact cognition, and what emerging research says about reclaiming mental clarity. Knowledge is power—and this might be a game-changer.",
+      "categories": [
+        "Expert Advice & Interviews"
+      ]
+    },
+    {
+      "source": "YouTube",
+      "url": "https://www.youtube.com/embed/yfPiiOtnz5g?si=FIe3KHmFW0YxcDM7",
+      "embedUrl": "https://www.youtube.com/embed/yfPiiOtnz5g",
+      "title": "Kegel Exercises Routine That Strengthens Your Pelvic Floor",
+      "description": "Bladder leaks aren’t just “part of getting older.” This guided Kegel routine helps you strengthen your pelvic floor and reconnect with your body—one squeeze at a time.",
+      "categories": [
+        "Symptoms & Relief"
+      ]
+    },
+    {
+      "source": "YouTube",
+      "url": "https://www.youtube.com/embed/-LzgmJKMxgU?si=24R4YYCa0z-vmSM8",
+      "embedUrl": "https://www.youtube.com/embed/-LzgmJKMxgU",
+      "title": "20 Min Strong Low Impact Full Body Dumbbell Workout",
+      "description": "Strength has no age limit. This joint-friendly, low-impact routine builds full-body power in just 20 minutes—no jumping, all muscle. Grab your dumbbells and let’s go.",
+      "categories": [
+        "Symptoms & Relief"
+      ]
+    },
+    {
+      "source": "YouTube",
+      "url": "https://www.youtube.com/embed/Wjb20SXIvA4?si=vCjsA8aRlSG74kLG",
+      "embedUrl": "https://www.youtube.com/embed/Wjb20SXIvA4",
+      "title": "Kegel Exercises for Women – A Beginners Guide",
+      "description": "New to Kegels? This beginner-friendly guide walks you through how to activate your pelvic floor muscles the right way—with clear, expert instruction to help you build strength, control, and confidence.",
+      "categories": [
+        "Symptoms & Relief"
+      ]
+    },
+    {
+      "source": "Instagram",
+      "url": "https://www.instagram.com/reel/DIlpWpPMJ3C/",
+      "embedUrl": "https://www.instagram.com/reel/DIlpWpPMJ3C/",
+      "title": "Why Progesterone Matters in Perimenopause + HRT",
+      "description": "Progesterone does more than protect your uterus—it supports your peace of mind. In this video, Dr. Noor Al-Humaidhi breaks down why progesterone is a key part of HRT during perimenopause. It helps balance estrogen to keep the uterine lining healthy, promotes deeper sleep, supports your stress response, and eases mood swings like anxiety, anger, and irritability.",
+      "categories": [
+        "Hormones & HRT"
+      ]
+    },
+    {
+      "source": "YouTube",
+      "url": "https://www.youtube.com/embed/9SLm76jQg3g?si=iZPgx2g4mFMgPwZU",
+      "embedUrl": "https://www.youtube.com/embed/9SLm76jQg3g",
+      "title": "How to Do the Epley Maneuver for Vertigo Relief",
+      "description": "Struggling with dizziness or spinning sensations? This video walks you through the Epley maneuver—a simple, effective technique to treat vertigo caused by inner ear issues. Watch the step-by-step demo, then see an animated view of what’s happening inside your ear to cause those unsettling symptoms.",
+      "categories": [
+        "Symptoms & Relief"
+      ]
+    },
+    {
+      "source": "YouTube",
+      "url": "https://www.youtube.com/embed/_gPBuz9Regc?si=WnqRc85_uoSG50m_",
+      "embedUrl": "https://www.youtube.com/embed/_gPBuz9Regc",
+      "title": "Ear Fullness or Pressure? It Might Be Eustachian Tube Dysfunction",
+      "description": "If your ears feel clogged, pressurized, or make clicking sounds, you’re not imagining it. Dr. Michelle explains what Eustachian Tube Dysfunction is, what causes it, and how to find relief. It’s a lesser-known condition with real impact—especially during hormonal shifts.",
+      "categories": [
+        "Expert Advice & Interviews"
+      ]
+    },
+    {
+      "source": "Instagram",
+      "url": "https://www.instagram.com/reel/C4pq6YDPKP7",
+      "embedUrl": "https://www.instagram.com/reel/C4pq6YDPKP7/",
+      "title": "What Is Raynaud’s Syndrome? Menopause, Estrogen & Cold Fingers Explained",
+      "description": "Learn how Raynaud’s Syndrome causes fingers and toes to turn white and cold—and why hormonal shifts like declining estrogen during menopause can intensify symptoms. Learn what’s happening in your blood vessels and why it matters.",
+      "categories": [
+        "Expert Advice & Interviews"
+      ]
+    },
+    {
+      "source": "Instagram",
+      "url": "https://www.instagram.com/reel/DL8XhQLAm-w/",
+      "embedUrl": "https://www.instagram.com/reel/DL8XhQLAm-w/",
+      "title": "Not All Hormones Are Created Equal: Why Delivery + Formulation Matter",
+      "description": "From progesterone vs. progestins to oral vs. transdermal estrogen, this is a must-watch if you’re considering menopausal hormone therapy. Whether you're navigating premature menopause, perimenopause, or menopause, you deserve more than vague advice. This video makes the science digestible and the options clearer.",
+      "categories": [
+        "Hormones & HRT"
+      ]
+    },
+    {
+      "source": "Instagram",
+      "url": "https://www.instagram.com/reel/DLpzoZ8t551",
+      "embedUrl": "https://www.instagram.com/reel/DLpzoZ8t551/",
+      "title": "The Funding Gap: What Gets More Money Than Women’s Health?",
+      "description": "This eye-opening video breaks down the absurd truth: male baldness, erectile dysfunction—even drunk mice—receive more research funding than endometriosis, PMDD, PCOS, and period pain. The numbers don’t lie—menstrual and hormonal health continue to be underfunded and under-prioritized. Watch to get fired up, informed, and ready to demand better.",
+      "categories": [
+        "Real Talk & Perspectives"
+      ]
+    },
+    {
+      "source": "Instagram",
+      "url": "https://www.instagram.com/reel/DENa3xZOIom",
+      "embedUrl": "https://www.instagram.com/reel/DENa3xZOIom/",
+      "title": "Brain Health Isn’t a Bonus—It’s the Baseline",
+      "description": "Learn how estrogen impacts brain health, how hormone therapy might play a protective role, and why lifestyle habits—from nutrition to neuroplasticity—matter more than you think. Get the facts on brain health tests and walk away with integrative, evidence-based strategies to support your memory and mental clarity—now and for decades to come.",
+      "categories": [
+        "Real Talk & Perspectives"
+      ]
+    },
+    {
+      "source": "YouTube",
+      "url": "https://www.youtube.com/live/oEIRzS2axJI?si=pl4-MFlWW-U6VctJ",
+      "embedUrl": "https://www.youtube.com/embed/oEIRzS2axJI",
+      "title": "HRT: How to find the right dose & type | Dr Louise Newson",
+      "description": "Still not feeling right on HRT? Wondering if your dose is too low or the type isn’t quite right? It can be a real balancing act to find what it right for you.",
+      "categories": [
+        "Hormones & HRT",
+        "Expert Advice & Interviews"
+      ]
+    },
+    {
+      "source": "YouTube",
+      "url": "https://youtu.be/ul0JmZQfqM4?si=P38fPfvAeon_CPm5",
+      "embedUrl": "https://www.youtube.com/embed/ul0JmZQfqM4",
+      "title": "The Lowest Dose of Estradiol Is NOT Best: Rethinking Menopause Hormone Therapy | Felice Gersh, MD",
+      "description": "Dose matters. Low doses may reduce hot flashes, but they are not enough to truly protect and restore your body during menopause. It’s time to move beyond survival and focus on optimization.",
+      "categories": [
+        "Hormones & HRT"
+      ]
+    },
+    {
+      "source": "YouTube",
+      "url": "https://youtu.be/3NX0rS4HF9U?si=XtTwdHSHsIL--pA5",
+      "embedUrl": "https://www.youtube.com/embed/3NX0rS4HF9U",
+      "title": "The Truth About Bleeding on Hormone Replacement Therapy",
+      "description": "If you are experiencing frustrating irregular bleeding while on hormone replacement therapy (HRT) during perimenopause or menopause, this video explains the most common benign causes, such as polyps, fibroids, or simply starting a new medication.",
+      "categories": [
+        "Hormones & HRT",
+        "Expert Advice & Interviews"
+      ]
+    },
+    {
+      "source": "YouTube",
+      "url": "https://youtu.be/uUo6kUtsrgQ?si=3uF9--exj9ISz1fu",
+      "embedUrl": "https://www.youtube.com/embed/uUo6kUtsrgQ",
+      "title": "Progesterone 101: Safety, Dosing, and Menopause Management",
+      "description": "Learn how to determine the right progesterone dose for menopausal hormone therapy based on your stage of menopause and estrogen levels. Dr. Heather Hirsch explains why progesterone is vital for uterine health and how to choose between continuous or cyclic dosing.",
+      "categories": [
+        "Hormones & HRT",
+        "Expert Advice & Interviews"
+      ]
+    },
+    {
+      "source": "YouTube",
+      "url": "https://youtu.be/bX9oO8BhIjw?si=9s_YPM15XpRg52F0",
+      "embedUrl": "https://www.youtube.com/embed/bX9oO8BhIjw",
+      "title": "Dealing With Progesterone Problems In Your HRT Routine: Tips And Tricks",
+      "description": "Dealing With Progesterone Problems In Your HRT Routine: Tips And Tricks: Many women experience side effects from progesterone as a part of hormone therapy. In this video, I go over the most common side effects of progesterone (prometrium) and alternatives to progesterone.",
+      "categories": [
+        "Hormones & HRT",
+        "Expert Advice & Interviews"
+      ]
+    },
+    {
+      "source": "YouTube",
+      "url": "https://youtu.be/tbCHA8V7zvg?si=rWcaTHNiTLRuZt7M",
+      "embedUrl": "https://www.youtube.com/embed/tbCHA8V7zvg",
+      "title": "Mirena IUD in Perimenopause: Birth control, bleeding, and HRT",
+      "description": "The Mirena IUD can be very useful for contraception and for reducing heavy or irregular bleeding. It can also provide endometrial protection when estradiol is added, which is one reason it is commonly used in menopause care.",
+      "categories": [
+        "Hormones & HRT",
+        "Expert Advice & Interviews"
+      ]
+    },
+    {
+      "source": "YouTube",
+      "url": "https://youtu.be/GaXe7fMvHIw?si=ip86cP-KhL4cwFgQ",
+      "embedUrl": "https://www.youtube.com/embed/GaXe7fMvHIw",
+      "title": "Progesterone & HRT: What it does, benefits in HRT, & dosing tips",
+      "description": "Progesterone is an essential life hormone that should be part of every woman's Hormone Replacement Therapy, regardless of whether she has her uterus or not.",
+      "categories": [
+        "Hormones & HRT",
+        "Expert Advice & Interviews"
+      ]
+    },
+    {
+      "source": "YouTube",
+      "url": "https://youtu.be/hR7gVjlM_e8?si=a4URwMF_sk3N0TYO",
+      "embedUrl": "https://www.youtube.com/embed/hR7gVjlM_e8",
+      "title": "Do you have progesterone intolerance, and how do you fix it?",
+      "description": "Are you feeling bloating, water retention or mood changes that you think could be from progesterone? Let's break down what this is, why it happens, and what you can do about it.",
+      "categories": [
+        "Hormones & HRT",
+        "Expert Advice & Interviews"
+      ]
+    },
+    {
+      "source": "YouTube",
+      "url": "https://youtu.be/jBDMRJRiwxY?si=yqgVivC_MaHnoevh",
+      "embedUrl": "https://www.youtube.com/embed/jBDMRJRiwxY",
+      "title": "Insert Progesterone Pills Vaginally??? Progesterone Intolerance Strategy",
+      "description": "Can you really use progesterone oral capsules vaginally? If you've struggled with progesterone intolerance — mood swings, anxiety, or insomnia — this video is for you.",
+      "categories": [
+        "Hormones & HRT",
+        "Expert Advice & Interviews"
+      ]
+    },
+    {
+      "source": "YouTube",
+      "url": "https://youtu.be/7kV7jtlw3iE?si=ZYfaa72-Mu74kMjF",
+      "embedUrl": "https://www.youtube.com/embed/7kV7jtlw3iE",
+      "title": "Histamine Intolerance - a topic for everyone!",
+      "description": "We talk about the '100 symptom condition' that is Histamine Intolerance",
+      "categories": [
+        "Symptoms & Relief"
+      ]
+    },
+    {
+      "source": "YouTube",
+      "url": "https://youtu.be/4kOFfQlXfDk?si=UPVhNcX39bSI7f2m",
+      "embedUrl": "https://www.youtube.com/embed/4kOFfQlXfDk",
+      "title": "After Meal Walking Workout 10 Minutes to Lower Your Blood Sugar",
+      "description": "Stroll through movements designed to aid digestion, regulate blood sugar, and boost overall well-being.",
+      "categories": [
+        "Midlife Health & Healthy Aging",
+        "Symptoms & Relief"
+      ]
+    },
+    {
+      "source": "YouTube",
+      "url": "https://youtu.be/15f6yF2ibT0?si=0s-Qz-EpJ9NmnDCu",
+      "embedUrl": "https://www.youtube.com/embed/15f6yF2ibT0",
+      "title": "Dr. Erica Montes, MD: How to Use Vaginal Estrogen Cream Correctly",
+      "description": "Step-by-step tutorial on how to properly use vaginal estrogen cream.",
+      "categories": [
+        "Hormones & HRT",
+        "Expert Advice & Interviews"
+      ]
+    },
+    {
+      "source": "YouTube",
+      "url": "https://youtu.be/3JrcVJYrbDA?si=zDTDMtvCBSstwQBs",
+      "embedUrl": "https://www.youtube.com/embed/3JrcVJYrbDA",
+      "title": "Insulin Resistance and Menopause Weight Gain - Fat On The Inside",
+      "description": "Are you gaining weight after menopause—even though you’re eating healthy and staying active? You might be experiencing menopause-related insulin resistance—also known as being “skinny fat.”",
+      "categories": [
+        "Midlife Health & Healthy Aging",
+        "Symptoms & Relief"
+      ]
+    },
+    {
+      "source": "YouTube",
+      "url": "https://youtu.be/ScEHK6Uphv4?si=PRqRe7JdtfWBOWUt",
+      "embedUrl": "https://www.youtube.com/embed/ScEHK6Uphv4",
+      "title": "Can You Take HRT After 60? The Truth Revealed",
+      "description": "Safely and benefits of starting or continuing transdermal estrogen and progesterone after 60. HRT can actually protect your long-term cardiovascular health and stop painful hot flashes.",
+      "categories": [
+        "Hormones & HRT"
+      ]
+    }
+  ]
 }
