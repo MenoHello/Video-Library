@@ -302,7 +302,8 @@
       "title": "Protect Your Bones in Menopause: Why a DEXA Scan Matters",
       "description": "Menopause can quietly steal bone strength—often without obvious symptoms. Estrogen plays a key role in keeping bones strong, and its decline can lead to faster bone loss. This video encourages women to take action early: schedule a DEXA scan, know your numbers, and start protecting your bone health during peri/menopause.",
       "categories": [
-        "Real Talk & Perspectives"
+        "Real Talk & Perspectives",
+        "Midlife Health & Healthy Aging"
       ]
     },
     {
@@ -394,7 +395,8 @@
       "title": "Frozen Shoulder and Menopause: What’s the Connection?",
       "description": "Shoulder stiffness or pain making daily movements difficult? You might be dealing with frozen shoulder—and yes, it could be linked to hormonal changes during peri/menopause. This video explores how declining estrogen can contribute to inflammation and joint issues like frozen shoulder, and why so many women first experience it around this stage of life.",
       "categories": [
-        "Expert Advice & Interviews"
+        "Expert Advice & Interviews",
+        "Symptoms & Relief"
       ]
     },
     {
@@ -536,18 +538,8 @@
       "title": "Brain Health Isn’t a Bonus—It’s the Baseline",
       "description": "Learn how estrogen impacts brain health, how hormone therapy might play a protective role, and why lifestyle habits—from nutrition to neuroplasticity—matter more than you think. Get the facts on brain health tests and walk away with integrative, evidence-based strategies to support your memory and mental clarity—now and for decades to come.",
       "categories": [
-        "Real Talk & Perspectives"
-      ]
-    },
-    {
-      "source": "YouTube",
-      "url": "https://www.youtube.com/live/oEIRzS2axJI?si=pl4-MFlWW-U6VctJ",
-      "embedUrl": "https://www.youtube.com/embed/oEIRzS2axJI",
-      "title": "HRT: How to find the right dose & type | Dr Louise Newson",
-      "description": "Still not feeling right on HRT? Wondering if your dose is too low or the type isn’t quite right? It can be a real balancing act to find what it right for you.",
-      "categories": [
-        "Hormones & HRT",
-        "Expert Advice & Interviews"
+        "Real Talk & Perspectives",
+        "Midlife Health & Healthy Aging"
       ]
     },
     {
@@ -639,6 +631,17 @@
     },
     {
       "source": "YouTube",
+      "url": "https://www.youtube.com/live/oEIRzS2axJI?si=pl4-MFlWW-U6VctJ",
+      "embedUrl": "https://www.youtube.com/embed/oEIRzS2axJI",
+      "title": "HRT: How to find the right dose & type | Dr Louise Newson",
+      "description": "Still not feeling right on HRT? Wondering if your dose is too low or the type isn’t quite right? It can be a real balancing act to find what it right for you.",
+      "categories": [
+        "Hormones & HRT",
+        "Expert Advice & Interviews"
+      ]
+    },
+    {
+      "source": "YouTube",
       "url": "https://youtu.be/7kV7jtlw3iE?si=ZYfaa72-Mu74kMjF",
       "embedUrl": "https://www.youtube.com/embed/7kV7jtlw3iE",
       "title": "Histamine Intolerance - a topic for everyone!",
@@ -688,6 +691,50 @@
       "description": "Safely and benefits of starting or continuing transdermal estrogen and progesterone after 60. HRT can actually protect your long-term cardiovascular health and stop painful hot flashes.",
       "categories": [
         "Hormones & HRT"
+      ]
+    },
+    {
+      "source": "YouTube",
+      "url": "https://youtu.be/MGBXPvvrJVo?si=PfCQcAbE-FbVEn4q",
+      "embedUrl": "https://www.youtube.com/embed/MGBXPvvrJVo",
+      "title": "HRT After 70: Do I Have to Take It for the Rest of My Life?",
+      "description": "If your doctor has hinted it's time to stop, here's the quick answer: there's no age when every woman has to stop. But \"you don't have to stop\" isn't the same as \"you should keep going.",
+      "categories": [
+        "Hormones & HRT",
+        "Expert Advice & Interviews"
+      ]
+    },
+    {
+      "source": "YouTube",
+      "url": "https://youtube.com/shorts/mdzSi7hoRh8?si=HtsVGvnQOWQZOhgp",
+      "embedUrl": "https://www.youtube.com/embed/mdzSi7hoRh8",
+      "title": "Can You Use HRT in Your 70s or 80s?",
+      "description": "There are lots of hormone options for women in their 70s and 80s.",
+      "categories": [
+        "Hormones & HRT",
+        "Expert Advice & Interviews"
+      ]
+    },
+    {
+      "source": "YouTube",
+      "url": "https://youtube.com/shorts/uEOKLeHlXcA?si=7lTjmUr2fXsIZenw",
+      "embedUrl": "https://www.youtube.com/embed/uEOKLeHlXcA",
+      "title": "Can you take HRT if you're over 60?",
+      "description": "It's very likely that you can based on individual cirsumstances.",
+      "categories": [
+        "Hormones & HRT",
+        "Expert Advice & Interviews"
+      ]
+    },
+    {
+      "source": "YouTube",
+      "url": "https://youtube.com/shorts/N5Qe6OODj7g?si=33j5RjQrABdAWKhi",
+      "embedUrl": "https://www.youtube.com/embed/N5Qe6OODj7g",
+      "title": "When Is It Too Late to Start HRT?",
+      "description": "Newer data says there is no age cut off. You may be able to sart HRT based on the status of your current heath and you use the safest route for your cirsumstances.",
+      "categories": [
+        "Hormones & HRT",
+        "Expert Advice & Interviews"
       ]
     }
   ]
